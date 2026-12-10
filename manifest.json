@@ -1,1 +1,17 @@
-{"name":"PiF70 PRO","short_name":"PiF70 PRO","start_url":"./index.html","display":"standalone","background_color":"#edf3f3","theme_color":"#123c43","icons":[{"src":"icon.png","sizes":"192x192","type":"image/png"}]}
+{
+  "name": "PiF70 PRO",
+  "short_name": "PiF70 PRO",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#edf3f3",
+  "theme_color": "#123c43",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "scope": "./",
+  "id": "./index.html"
+}
